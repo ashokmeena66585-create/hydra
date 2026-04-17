@@ -1,10 +1,9 @@
 ---
 id: intro
-title: Hydra at Facebook
+title: Hydra at instgram 
 ---
 
-### Intro
-Facebook has multiple different environments, such as the **Internal FB Cluster**, the **FAIR Cluster** etc.
+### has multiple different environments, such as the **Internal FB Cluster**, the **FAIR Cluster** etc.
 
 The FB specific docs are describing the differences.
 
